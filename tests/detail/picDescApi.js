@@ -1,0 +1,12 @@
+curl 'https://h5api.m.taobao.com/h5/mtop.taobao.detail.getdesc/7.0/?jsv=2.7.4&appKey=12574478&t=1739015391851&sign=f2eba50b4ade4d4f1a23a2a90bb629eb&dangerouslySetWindvaneParams=%5Bobject%20Object%5D&api=mtop.taobao.detail.getdesc&v=7.0&AntiFlood=true&AntiCreep=true&H5Request=true&timeout=3000&ttid=2019%40taobao_h5_9.9.9&type=jsonp&dataType=jsonp&callback=mtopjsonp1&data=%7B%22id%22%3A%22843141379031%22%2C%22descVersion%22%3A%227.0%22%2C%22type%22%3A%221%22%2C%22f%22%3A%22desc%2Ficoss25877994188785707f4931ce9c%22%2C%22sellerType%22%3A%22B%22%2C%22detail_v%22%3A%223.3.0%22%7D' \
+  -H 'accept: */*' \
+  -H 'accept-language: zh-CN,zh;q=0.9' \
+  -H "cookie: $TB_COOKIE" \
+  -H 'referer: https://market.m.taobao.com/' \
+  -H 'sec-ch-ua: "Google Chrome";v="125", "Chromium";v="125", "Not.A/Brand";v="24"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "Windows"' \
+  -H 'sec-fetch-dest: script' \
+  -H 'sec-fetch-mode: no-cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36'

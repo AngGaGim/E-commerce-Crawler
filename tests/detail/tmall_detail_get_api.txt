@@ -1,0 +1,967 @@
+{
+    "api": "mtop.taobao.pcdetail.data.get",
+    "data": {
+        "seller": {
+            "creditLevel": "16",
+            "creditLevelIcon": "//gw.alicdn.com/tfs/TB1MpufDhjaK1RjSZKzXXXVwXXa-165-45.png",
+            "evaluates": [
+                {
+                    "level": "1",
+                    "levelText": "高",
+                    "score": "4.8 ",
+                    "title": "宝贝描述",
+                    "type": "desc"
+                },
+                {
+                    "level": "0",
+                    "levelText": "平",
+                    "score": "4.8 ",
+                    "title": "卖家服务",
+                    "type": "serv"
+                },
+                {
+                    "level": "-1",
+                    "levelText": "低",
+                    "score": "4.8 ",
+                    "title": "跨境物流",
+                    "type": "post"
+                }
+            ],
+            "pcShopUrl": "//shop479456214.taobao.com",
+            "sellerId": "4066234693",
+            "sellerNick": "天猫国际海外直购",
+            "sellerType": "B",
+            "shopIcon": "https://img.alicdn.com/imgextra/i4/6000000003216/O1CN01iQgDcv1ZcyWMeVMRD_!!6000000003216-2-shopmanager.png",
+            "shopId": "479456214",
+            "shopName": "天猫国际全球探物",
+            "tagIcon": "//gw.alicdn.com/tfs/TB1889mggMPMeJjy1XbXXcwxVXa-113-28.png",
+            "userId": "4066234693"
+        },
+        "item": {
+            "bottomIcons": [],
+            "images": [
+                "https://gw.alicdn.com/imgextra/O1CN01xXxUyh1kXRlcC8Jrt_!!4066234693-0-tmg_sticker.jpg",
+                "https://gw.alicdn.com/imgextra/O1CN01HpHeTI1kXRchtjVhT_!!4066234693.jpg",
+                "https://gw.alicdn.com/imgextra/O1CN01TWZOIB1kXRcdF0d36_!!4066234693.jpg",
+                "https://gw.alicdn.com/imgextra/O1CN016nTnkH1kXRcUtYdkD_!!4066234693.jpg",
+                "https://gw.alicdn.com/imgextra/O1CN01SUHj2U1kXRceKSN7y_!!4066234693.jpg"
+            ],
+            "itemId": "742647274960",
+            "pcADescUrl": "//market.m.taobao.com/app/detail-project/desc/index.html?id=742647274960&descVersion=7.0&type=1&f=icoss!0742647274960!13371669917&sellerType=B",
+            "qrCode": "https://h5.m.taobao.com/awp/core/detail.htm?id=742647274960",
+            "spuId": "0",
+            "title": "香港直邮COACH蔻驰女士PVC配皮时尚潮流气质单肩斜挎手提包CH287",
+            "titleIcon": "//gw.alicdn.com/tfs/TB1KuplSpXXXXawXpXXXXXXXXXX-135-36.png",
+            "useWirelessDesc": "true",
+            "vagueSellCount": "71",
+            "videos": [
+                {
+                    "actionEvent": {
+                        "exposureArgs": {
+                            "item_id": "742647274960",
+                            "video_id": "489593705443"
+                        },
+                        "openUrlEventArgs": {
+                            "enableUserTrackEvent": "true",
+                            "userTrackArgs": {
+                                "page": "Page_Detail",
+                                "type": "userTrack",
+                                "item_id": "742647274960",
+                                "arg1": "Page_Detail_Videos_Dx_Skip",
+                                "video_id": "489593705443"
+                            }
+                        }
+                    },
+                    "itemId": "742647274960",
+                    "spatialVideoDimension": "1:1",
+                    "type": "2",
+                    "url": "https://cloud.video.taobao.com/play/u/4066234693/p/2/e/6/t/1/489593705443.mp4?appKey=38829",
+                    "videoId": "489593705443",
+                    "videoThumbnailURL": "https://gw.alicdn.com/imgextra/O1CN01xXxUyh1kXRlcC8Jrt_!!4066234693-0-tmg_sticker.jpg",
+                    "weexRecommendUrl": "https://market.m.taobao.com/apps/market/detailrax/recommend-items.html?spm=a2116h.app.0.0.16d957e9U2bxVj&wh_weex=true&itemId=742647274960"
+                }
+            ]
+        },
+        "feature": {
+            "pcResistDetail": "false",
+            "tmwOverseasScene": "false",
+            "pcIdentityRisk": "false",
+            "tmallhkScene": "true"
+        },
+        "plusViewVO": {
+            "guessLikeVO": {
+                "bizCode": "",
+                "hit": "true"
+            },
+            "rankVO": {
+                "bizCode": "",
+                "hit": "true",
+                "spm": "aliabtest714521_830745"
+            },
+            "industryParamVO": {
+                "basicParamList": [
+                    {
+                        "propertyName": "品牌",
+                        "valueName": "COACH/蔻驰"
+                    },
+                    {
+                        "propertyName": "提拎部件类型",
+                        "valueName": "无提把"
+                    },
+                    {
+                        "propertyName": "箱包外袋种类",
+                        "valueName": "无外袋"
+                    },
+                    {
+                        "propertyName": "箱包硬度",
+                        "valueName": "中"
+                    },
+                    {
+                        "propertyName": "有无夹层",
+                        "valueName": "无"
+                    },
+                    {
+                        "propertyName": "销售渠道类型",
+                        "valueName": "商场同款(线上线下都销售)"
+                    },
+                    {
+                        "propertyName": "肩带样式",
+                        "valueName": "链条肩带"
+                    },
+                    {
+                        "propertyName": "闭合方式",
+                        "valueName": "拉链搭扣"
+                    },
+                    {
+                        "propertyName": "配饰",
+                        "valueName": "无"
+                    },
+                    {
+                        "propertyName": "成色",
+                        "valueName": "全新"
+                    },
+                    {
+                        "propertyName": "是否可折叠",
+                        "valueName": "否"
+                    },
+                    {
+                        "propertyName": "图案",
+                        "valueName": "纯色"
+                    },
+                    {
+                        "propertyName": "颜色分类",
+                        "valueName": "深棕色配黑色 卡其色拼色"
+                    }
+                ],
+                "bizCode": "",
+                "enhanceParamList": [
+                    {
+                        "propertyIconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01Za3s3Y20CrbIwiFBy_!!6000000006814-2-tps-96-96.png",
+                        "propertyName": "适用场景",
+                        "valueName": "日常搭配"
+                    },
+                    {
+                        "propertyIconUrl": "https://gw.alicdn.com/imgextra/i1/O1CN01gkdyvt1UcuPlDUjfs_!!6000000002539-2-tps-96-96.png",
+                        "propertyName": "大小",
+                        "valueName": "中"
+                    },
+                    {
+                        "propertyIconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01bVfaHj1HjEt63knVt_!!6000000000793-2-tps-96-96.png",
+                        "propertyName": "适用对象",
+                        "valueName": "女性"
+                    },
+                    {
+                        "propertyIconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01QhsUvg1Monm3esVkr_!!6000000001482-2-tps-96-96.png",
+                        "propertyName": "质地",
+                        "valueName": "皮革"
+                    },
+                    {
+                        "propertyIconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01VlcxM327qR7zS0Ulf_!!6000000007848-2-tps-96-96.png",
+                        "propertyName": "风格",
+                        "valueName": "休闲"
+                    },
+                    {
+                        "propertyIconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01vqxbfW1J0vnpdz7I0_!!6000000000967-2-tps-96-96.png",
+                        "propertyName": "款式",
+                        "valueName": "单肩包"
+                    },
+                    {
+                        "propertyIconUrl": "https://gw.alicdn.com/imgextra/i1/O1CN01Tc4KJu1pbdF4SrgLr_!!6000000005379-2-tps-96-96.png",
+                        "propertyName": "流行款式名称",
+                        "valueName": "单肩包"
+                    }
+                ],
+                "hit": "true"
+            },
+            "headAtmosphereBeltVO": {
+                "bizCode": "",
+                "hit": "true",
+                "valid": "false"
+            },
+            "commentListVO": {
+                "bizCode": "",
+                "ext": {
+                    "countShow": "\"false\""
+                },
+                "hit": "true"
+            },
+            "pcFrontSkuQuantityLimitVO": {
+                "bizCode": "",
+                "hit": "true"
+            },
+            "buyParamVO": {
+                "bizCode": "",
+                "ext": {
+                    "autoApplCoupSource": "pcDetailOrder",
+                    "needAutoApplCoup": "true"
+                },
+                "hit": "true",
+                "spm": "aliabtest582366_724531"
+            }
+        },
+        "skuCore": {
+            "sku2info": {
+                "0": {
+                    "logisticsTime": "24:00前付款,预计9天内送达",
+                    "moreQuantity": "false",
+                    "price": {
+                        "priceColorNew": "#7A7A7A",
+                        "priceMoney": "203400",
+                        "priceText": "2034",
+                        "priceTitle": "优惠前"
+                    },
+                    "quantity": "30",
+                    "quantityDisplayValue": "1",
+                    "quantityText": "有货",
+                    "subPrice": {
+                        "priceBgColor": "#FF5000",
+                        "priceColor": "#FFFFFF",
+                        "priceColorNew": "#FF5000",
+                        "priceMoney": "139425",
+                        "priceText": "1394.25",
+                        "priceTitle": "券后",
+                        "priceTitleColor": "#FFFFFF"
+                    }
+                },
+                "5119905256905": {
+                    "moreQuantity": "false",
+                    "price": {
+                        "priceColorNew": "#FF5000",
+                        "priceMoney": "200800",
+                        "priceText": "2008"
+                    },
+                    "quantity": "0",
+                    "quantityDisplayValue": "1",
+                    "quantityErrorMsg": "超出商品库存限制",
+                    "quantityText": "无货"
+                },
+                "5697521771031": {
+                    "logisticsTime": "24:00前付款,预计9天内送达",
+                    "moreQuantity": "false",
+                    "price": {
+                        "priceColorNew": "#7A7A7A",
+                        "priceMoney": "203400",
+                        "priceText": "2034",
+                        "priceTitle": "优惠前"
+                    },
+                    "quantity": "30",
+                    "quantityDisplayValue": "1",
+                    "quantityText": "有货",
+                    "subPrice": {
+                        "priceBgColor": "#FF5000",
+                        "priceColor": "#FFFFFF",
+                        "priceColorNew": "#FF5000",
+                        "priceMoney": "139425",
+                        "priceText": "1394.25",
+                        "priceTitle": "券后",
+                        "priceTitleColor": "#FFFFFF"
+                    }
+                }
+            },
+            "skuItem": {
+                "itemStatus": "0",
+                "renderSku": "true",
+                "unitBuy": "1"
+            }
+        },
+        "params": {
+            "aplusParams": "[]",
+            "trackParams": {
+                "detailabtestdetail": ""
+            },
+            "userAbtestDetail": "365560_447259"
+        },
+        "skuBase": {
+            "components": [],
+            "props": [
+                {
+                    "comboProperty": "false",
+                    "hasImage": "false",
+                    "name": "规格",
+                    "packProp": "false",
+                    "pid": "-1",
+                    "values": [
+                        {
+                            "comboPropertyValue": "false",
+                            "name": "通用",
+                            "sortOrder": "1",
+                            "vid": "-1"
+                        }
+                    ]
+                },
+                {
+                    "comboProperty": "false",
+                    "hasImage": "true",
+                    "name": "颜色分类",
+                    "nameDesc": "（2）",
+                    "packProp": "false",
+                    "pid": "1627207",
+                    "values": [
+                        {
+                            "comboPropertyValue": "false",
+                            "image": "https://gw.alicdn.com/bao/uploaded/i3/4066234693/O1CN0172C7C61kXRchU2g09_!!4066234693.jpg",
+                            "name": "深棕色配黑色",
+                            "sortOrder": "0",
+                            "vid": "814310660"
+                        },
+                        {
+                            "comboPropertyValue": "false",
+                            "image": "https://gw.alicdn.com/bao/uploaded/i4/4066234693/O1CN01uz1FsK1kXRiJ7G6B1_!!4066234693.jpg",
+                            "name": "卡其色拼色",
+                            "sortOrder": "2",
+                            "vid": "324454224"
+                        }
+                    ]
+                }
+            ],
+            "skus": [
+                {
+                    "propPath": "-1:-1;1627207:814310660",
+                    "skuId": "5119905256905"
+                },
+                {
+                    "propPath": "-1:-1;1627207:324454224",
+                    "skuId": "5697521771031"
+                }
+            ]
+        },
+        "pcTrade": {
+            "bizDataBuyParams": {},
+            "buyNowUrl": "//buy.tmall.com/order/confirm_order.htm",
+            "pcBuyParams": {
+                "virtual": "false",
+                "buy_now": "3928.00",
+                "auction_type": "b",
+                "x-uid": "",
+                "title": "香港直邮COACH蔻驰女士PVC配皮时尚潮流气质单肩斜挎手提包CH287",
+                "buyer_from": "ecity",
+                "page_from_type": "main_site_pc",
+                "detailIsLimit": "false",
+                "who_pay_ship": "卖家承担运费",
+                "rootCatId": "50006842",
+                "auto_post1": null,
+                "routeToNewPc": "1",
+                "auto_post": "false",
+                "seller_nickname": "天猫国际全球探物",
+                "photo_url": "i4/4066234693/O1CN01clcPDW1kXRle90MDs_!!4066234693-0-tmg_sticker.jpg",
+                "current_price": "3928.00",
+                "region": "香港",
+                "seller_id": "c52d0c6969556ae2b2e7b004865a7f14",
+                "etm": ""
+            },
+            "pcCartParam": {
+                "xxc": "taobaoSearch",
+                "areaId": "350206",
+                "addressId": "22227116717"
+            },
+            "tradeType": "2"
+        },
+        "componentsVO": {
+            "headImageVO": {
+                "images": [
+                    "https://gw.alicdn.com/imgextra/O1CN01xXxUyh1kXRlcC8Jrt_!!4066234693-0-tmg_sticker.jpg",
+                    "https://gw.alicdn.com/imgextra/O1CN01HpHeTI1kXRchtjVhT_!!4066234693.jpg",
+                    "https://gw.alicdn.com/imgextra/O1CN01TWZOIB1kXRcdF0d36_!!4066234693.jpg",
+                    "https://gw.alicdn.com/imgextra/O1CN016nTnkH1kXRcUtYdkD_!!4066234693.jpg",
+                    "https://gw.alicdn.com/imgextra/O1CN01SUHj2U1kXRceKSN7y_!!4066234693.jpg"
+                ],
+                "videos": [
+                    {
+                        "itemId": "742647274960",
+                        "spatialVideoDimension": "1:1",
+                        "url": "https://cloud.video.taobao.com/play/u/4066234693/p/2/e/6/t/1/489593705443.mp4?appKey=38829",
+                        "videoId": "489593705443",
+                        "videoThumbnailURL": "https://gw.alicdn.com/imgextra/O1CN01xXxUyh1kXRlcC8Jrt_!!4066234693-0-tmg_sticker.jpg"
+                    }
+                ]
+            },
+            "headerVO": {
+                "buttons": [
+                    {
+                        "background": {
+                            "alpha": "1.0",
+                            "disabledAlpha": "1.0",
+                            "gradientColor": [
+                                "#7A3BE7",
+                                "#B948F1"
+                            ]
+                        },
+                        "disabled": "false",
+                        "events": [
+                            {
+                                "fields": {
+                                    "url": "//pages.tmall.com/wow/z/import/tmg-ch-tubes/fJiiCQT5DbMxQXAaQeGc"
+                                },
+                                "type": "onClick"
+                            }
+                        ],
+                        "subTitle": {},
+                        "title": {
+                            "text": "搜天猫国际"
+                        },
+                        "type": "search_in_tmallhk"
+                    },
+                    {
+                        "background": {
+                            "alpha": "1.0",
+                            "disabledAlpha": "1.0",
+                            "gradientColor": [
+                                "#343434"
+                            ]
+                        },
+                        "disabled": "false",
+                        "events": [
+                            {
+                                "fields": {
+                                    "url": "//shop479456214.taobao.com/search.htm"
+                                },
+                                "type": "onClick"
+                            }
+                        ],
+                        "subTitle": {},
+                        "title": {
+                            "text": "搜本店"
+                        },
+                        "type": "search_in_store"
+                    }
+                ],
+                "logoJumpUrl": "http://www.tmall.hk",
+                "mallLogo": "https://img.alicdn.com/imgextra/i1/O1CN01nToS041IQkWFthCav_!!6000000000888-2-tps-936-106.png",
+                "searchText": "搜索宝贝"
+            },
+            "storeCardVO": {
+                "buttons": [
+                    {
+                        "disabled": "false",
+                        "events": [
+                            {
+                                "fields": {
+                                    "url": "//shop479456214.taobao.com"
+                                },
+                                "type": "openUrl"
+                            }
+                        ],
+                        "image": {
+                            "gifAnimated": "false",
+                            "imageUrl": "https://img.alicdn.com/imgextra/i4/O1CN01jn67ow1ZhYeiTJlZn_!!6000000003226-55-tps-24-24.svg"
+                        },
+                        "title": {
+                            "text": "进入店铺"
+                        },
+                        "type": "enter_shop"
+                    }
+                ],
+                "creditLevel": "16",
+                "creditLevelIcon": "//gw.alicdn.com/tfs/TB1MpufDhjaK1RjSZKzXXXVwXXa-165-45.png",
+                "evaluates": [
+                    {
+                        "score": "4.6",
+                        "title": "宝贝质量"
+                    },
+                    {
+                        "score": "4.6",
+                        "title": "服务保障"
+                    },
+                    {
+                        "score": "4.4",
+                        "title": "物流速度"
+                    }
+                ],
+                "labelList": [
+                    {
+                        "contentDesc": "物流体验良好"
+                    },
+                    {
+                        "contentDesc": "服务体验良好"
+                    },
+                    {
+                        "contentDesc": "商品体验良好"
+                    }
+                ],
+                "overallScore": "4.0",
+                "sellerType": "B",
+                "shopIcon": "https://img.alicdn.com/imgextra/i4/6000000003216/O1CN01iQgDcv1ZcyWMeVMRD_!!6000000003216-2-shopmanager.png",
+                "shopName": "天猫国际全球探物",
+                "shopUrl": "//shop479456214.taobao.com"
+            },
+            "titleVO": {
+                "salesDesc": "已售 71",
+                "subTitles": [
+                    {
+                        "title": "美国品牌",
+                        "titleBeforeIcon": "//g.alicdn.com/mui/flag-img/circle@2x/US.png"
+                    }
+                ],
+                "title": {
+                    "title": "香港直邮COACH蔻驰女士PVC配皮时尚潮流气质单肩斜挎手提包CH287"
+                }
+            },
+            "bannerVO": {
+                "imageUrl": "https://img.alicdn.com/imgextra/i2/O1CN01FFzZRW1U7lUORwap8_!!6000000002471-2-tps-1980-160.png",
+                "type": "tmgPostGate"
+            },
+            "debugVO": {
+                "host": "taodetail011010171146.center.na610@11.10.171.146",
+                "traceId": "213e385a17388293647858220e5467"
+            },
+            "umpPriceLogVO": {
+                "bcType": "b",
+                "bs": "businessScenario",
+                "dumpInvoke": "0",
+                "map": "{5697521771031:{\"channelKeyD\":\"empty\",\"fpChannelKeyD\":\"empty\",\"price1\":\"2034.00\",\"price2\":\"1394.25\",\"price3\":\"3928.00\",\"sourceTypeKeyD\":\"4_taobaoSearch\",\"utcDNow\":\"14_24000^gsp_32544^24_189400^5_88^22_7343\",\"utcDPre\":\"noProm\"}}",
+                "priceTId": "2150495317388289775406566e1a07",
+                "sellerId": "4066234693",
+                "sid": "5697521771031",
+                "traceId": "213e385a17388293647858220e5467",
+                "type": "99",
+                "umpCreateTime": "2025-02-06 16:09:24",
+                "version": "2.1",
+                "xobjectId": "742647274960"
+            },
+            "deliveryVO": {
+                "addressId": "22227116717",
+                "agingDesc": "24:00前付款,预计9天内送达",
+                "areaId": "350206",
+                "deliverToCity": "厦门市",
+                "deliveryFromAddr": "香港",
+                "deliveryToAddr": "厦门市 湖里区 湖里街道",
+                "deliveryToDistrict": "湖里区",
+                "freight": "运费: 免运费"
+            },
+            "o2oVo": {
+                "enableJzLocalizationProduct": "false"
+            },
+            "bottomBarVO": {
+                "buyInMobile": "false",
+                "leftButtons": [
+                    {
+                        "background": {
+                            "alpha": "1.0",
+                            "disabledAlpha": "1.0",
+                            "disabledColor": [
+                                "#FB49CE",
+                                "#FF2B6C"
+                            ],
+                            "gradientColor": [
+                                "#FB49CE",
+                                "#FF2B6C"
+                            ]
+                        },
+                        "disabled": "false",
+                        "title": {
+                            "alpha": "1.0",
+                            "bold": "true",
+                            "color": "#ffffff",
+                            "disabledAlpha": "0.2",
+                            "disabledColor": "#80ffffff",
+                            "fontSize": "16",
+                            "text": "领券购买"
+                        },
+                        "type": "buy_now"
+                    },
+                    {
+                        "background": {
+                            "alpha": "1.0",
+                            "disabledAlpha": "1.0",
+                            "disabledColor": [
+                                "#9D6FFA",
+                                "#8B24DC"
+                            ],
+                            "gradientColor": [
+                                "#9D6FFA",
+                                "#8B24DC"
+                            ]
+                        },
+                        "disabled": "false",
+                        "title": {
+                            "alpha": "1.0",
+                            "bold": "true",
+                            "color": "#ffffff",
+                            "disabledAlpha": "0.2",
+                            "disabledColor": "#33ffffff",
+                            "fontSize": "16",
+                            "text": "加入购物车"
+                        },
+                        "type": "add_cart"
+                    }
+                ],
+                "rightButtons": [
+                    {
+                        "disabled": "false",
+                        "icon": {
+                            "alpha": "1.0",
+                            "color": "#666666",
+                            "disabledAlpha": "1.0",
+                            "disabledColor": "#dddddd",
+                            "iconFontName": "뀚",
+                            "size": "14"
+                        },
+                        "title": {
+                            "alpha": "1.0",
+                            "bold": "false",
+                            "color": "#666666",
+                            "disabledAlpha": "1.0",
+                            "disabledColor": "#666666",
+                            "fontSize": "14",
+                            "text": "收藏"
+                        },
+                        "type": "collect"
+                    }
+                ]
+            },
+            "extensionInfoVO": {
+                "infos": [
+                    {
+                        "items": [
+                            {
+                                "text": [
+                                    "每300减40"
+                                ]
+                            },
+                            {
+                                "text": [
+                                    "每件直降16%"
+                                ]
+                            },
+                            {
+                                "text": [
+                                    "同地址满199包邮"
+                                ]
+                            }
+                        ],
+                        "title": "优惠",
+                        "type": "DAILY_COUPON"
+                    },
+                    {
+                        "items": [
+                            {
+                                "icon": "https://gw.alicdn.com/imgextra/i2/O1CN017ZsqJR1wHCv11V4bP_!!6000000006282-2-tps-269-54.png",
+                                "text": [
+                                    "0元入会，抢限量好券"
+                                ]
+                            },
+                            {
+                                "icon": "https://img.alicdn.com/imgextra/i4/O1CN01rH1w2t1muuzylT92V_!!6000000005015-2-tps-268-53.png",
+                                "text": [
+                                    "进补贴会场，抢真5折好货"
+                                ]
+                            }
+                        ],
+                        "title": "活动",
+                        "type": "ACTIVITIES"
+                    },
+                    {
+                        "items": [
+                            {
+                                "text": [
+                                    "不支持7天无理由退货",
+                                    "退货宝",
+                                    "正品保障",
+                                    "证照公示"
+                                ]
+                            }
+                        ],
+                        "title": "保障",
+                        "type": "GUARANTEE"
+                    },
+                    {
+                        "items": [
+                            {
+                                "text": [
+                                    "COACH/蔻驰"
+                                ],
+                                "title": "品牌"
+                            },
+                            {
+                                "text": [
+                                    "无提把"
+                                ],
+                                "title": "提拎部件类型"
+                            },
+                            {
+                                "text": [
+                                    "休闲"
+                                ],
+                                "title": "风格"
+                            },
+                            {
+                                "text": [
+                                    "无外袋"
+                                ],
+                                "title": "箱包外袋种类"
+                            },
+                            {
+                                "text": [
+                                    "中"
+                                ],
+                                "title": "箱包硬度"
+                            },
+                            {
+                                "text": [
+                                    "无"
+                                ],
+                                "title": "有无夹层"
+                            },
+                            {
+                                "text": [
+                                    "单肩包"
+                                ],
+                                "title": "流行款式名称"
+                            },
+                            {
+                                "text": [
+                                    "商场同款(线上线下都销售)"
+                                ],
+                                "title": "销售渠道类型"
+                            },
+                            {
+                                "text": [
+                                    "链条肩带"
+                                ],
+                                "title": "肩带样式"
+                            },
+                            {
+                                "text": [
+                                    "女性"
+                                ],
+                                "title": "适用对象"
+                            },
+                            {
+                                "text": [
+                                    "拉链搭扣"
+                                ],
+                                "title": "闭合方式"
+                            },
+                            {
+                                "text": [
+                                    "日常搭配"
+                                ],
+                                "title": "适用场景"
+                            },
+                            {
+                                "text": [
+                                    "无"
+                                ],
+                                "title": "配饰"
+                            },
+                            {
+                                "text": [
+                                    "全新"
+                                ],
+                                "title": "成色"
+                            },
+                            {
+                                "text": [
+                                    "单肩包"
+                                ],
+                                "title": "款式"
+                            },
+                            {
+                                "text": [
+                                    "否"
+                                ],
+                                "title": "是否可折叠"
+                            },
+                            {
+                                "text": [
+                                    "中"
+                                ],
+                                "title": "大小"
+                            },
+                            {
+                                "text": [
+                                    "皮革"
+                                ],
+                                "title": "质地"
+                            },
+                            {
+                                "text": [
+                                    "纯色"
+                                ],
+                                "title": "图案"
+                            },
+                            {
+                                "text": [
+                                    "深棕色配黑色 卡其色拼色"
+                                ],
+                                "title": "颜色分类"
+                            }
+                        ],
+                        "title": "参数",
+                        "type": "BASE_PROPS"
+                    }
+                ]
+            },
+            "rightBarVO": {
+                "buyerButtons": [
+                    {
+                        "disabled": "false",
+                        "href": "//huodong.taobao.com/wow/z/tbhome/default/extension-download-guide?spm=a21bo.jianhua/a.20220530.1.6e742a89RInddJ&bc_fl_src=tbsite_YxOHU7Kn",
+                        "icon": "//gw.alicdn.com/imgextra/i1/O1CN01qhNNbf1y3aVWMZJgU_!!6000000006523-2-tps-56-56.png",
+                        "label": "官方插件",
+                        "priority": "201",
+                        "type": "plugin"
+                    },
+                    {
+                        "disabled": "false",
+                        "href": "//cart.taobao.com",
+                        "icon": "//gw.alicdn.com/imgextra/i3/O1CN01Od2GJC1fxwVlcd1UA_!!6000000004074-2-tps-56-56.png",
+                        "label": "购物车",
+                        "priority": "199",
+                        "type": "cart2"
+                    },
+                    {
+                        "disabled": "false",
+                        "href": "https://h5.m.taobao.com/awp/core/detail.htm?id=742647274960",
+                        "icon": "//gw.alicdn.com/imgextra/i1/O1CN01D84lgZ1zRgxZVZYLE_!!6000000006711-55-tps-28-28.svg",
+                        "label": "商品码",
+                        "priority": "198",
+                        "type": "qrcode"
+                    },
+                    {
+                        "disabled": "false",
+                        "icon": "//gw.alicdn.com/imgextra/i3/O1CN01qyqd6N271bIfKZwyt_!!6000000007737-2-tps-56-56.png",
+                        "priority": "196",
+                        "type": "feedback"
+                    },
+                    {
+                        "disabled": "false",
+                        "priority": "1",
+                        "type": "backTop"
+                    }
+                ],
+                "sellerButtons": []
+            },
+            "priceVO": {
+                "extraPrice": {
+                    "hiddenPrice": "false",
+                    "priceBgColor": "#FF5000",
+                    "priceColor": "#FFFFFF",
+                    "priceColorNew": "#FF5000",
+                    "priceMoney": "139425",
+                    "priceText": "1394.25",
+                    "priceTitle": "券后",
+                    "priceTitleColor": "#FFFFFF",
+                    "priceUnit": "￥"
+                },
+                "isNewStyle": "true",
+                "price": {
+                    "hiddenPrice": "false",
+                    "priceColor": "#FF4F00",
+                    "priceColorNew": "#7A7A7A",
+                    "priceMoney": "203400",
+                    "priceText": "2034",
+                    "priceTitle": "新春开门红",
+                    "priceTitleColor": "#FF4F00",
+                    "priceUnit": "￥"
+                }
+            },
+            "webfontVO": {
+                "enableWebfont": "false"
+            },
+            "tabVO": {
+                "tabList": [
+                    {
+                        "icon": "https://img.alicdn.com/imgextra/i1/O1CN016DNujx1yMMj6NMXVv_!!6000000006564-55-tps-24-24.svg",
+                        "name": "comments",
+                        "sort": "1",
+                        "title": "用户评价"
+                    },
+                    {
+                        "icon": "https://img.alicdn.com/imgextra/i1/O1CN016DNujx1yMMj6NMXVv_!!6000000006564-55-tps-24-24.svg",
+                        "name": "base_drops",
+                        "sort": "2",
+                        "title": "参数信息"
+                    },
+                    {
+                        "icon": "https://img.alicdn.com/imgextra/i1/O1CN016DNujx1yMMj6NMXVv_!!6000000006564-55-tps-24-24.svg",
+                        "name": "desc",
+                        "sort": "3",
+                        "title": "图文详情"
+                    },
+                    {
+                        "icon": "https://img.alicdn.com/imgextra/i1/O1CN016DNujx1yMMj6NMXVv_!!6000000006564-55-tps-24-24.svg",
+                        "name": "recommends",
+                        "sort": "4",
+                        "title": "本店推荐"
+                    },
+                    {
+                        "name": "guessULike",
+                        "sort": "5",
+                        "title": "看了又看"
+                    }
+                ]
+            },
+            "priceDescVO": {
+                "descItems": [
+                    {
+                        "event": [
+                            {
+                                "fields": {
+                                    "url": "https://pages.tmall.com/wow/import/act/detail-taxes?wh_biz=tm&wh_weex=true&data=%7B%22taxDescTittle%22%3A%22%E7%A8%8E%E8%B4%B9%E8%AF%B4%E6%98%8E%22%2C%22taxDesc%22%3A%5B%7B%22%E5%95%86%E5%93%81%E8%BF%9B%E5%8F%A3%E7%A8%8E%22%3A%7B%22%E6%82%A8%E6%89%80%E8%B4%AD%E4%B9%B0%E7%9A%84%E5%95%86%E5%93%81%E5%B7%B2%E5%8C%85%E5%90%AB%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86%E8%BF%9B%E5%8F%A3%E7%A8%8E%EF%BC%8C%E4%B8%AA%E5%88%AB%E5%95%86%E5%93%81%E7%A8%8E%E8%B4%B9%E7%94%B1%E5%95%86%E5%AE%B6%E6%89%BF%E6%8B%85%EF%BC%8C%E6%82%A8%E6%97%A0%E9%9C%80%E5%86%8D%E8%A1%8C%E6%94%AF%E4%BB%98%E3%80%82%22%3A%22%22%7D%7D%2C%7B%22%E8%BF%9B%E5%8F%A3%E7%A8%8E%E7%A8%8E%E7%8E%87%22%3A%7B%229.1%25%22%3A%22%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%85%B3%E8%A7%84%E5%AE%9A%EF%BC%8C%E4%B8%8D%E5%90%8C%E7%B1%BB%E7%9B%AE%E7%9A%84%E5%95%86%E5%93%81%E5%BE%81%E6%94%B6%E7%A8%8E%E7%8E%87%E4%B8%8D%E5%90%8C%EF%BC%8C%E8%AF%A5%E5%95%86%E5%93%81%E7%9A%84%E8%BF%9B%E5%8F%A3%E7%A8%8E%E7%8E%87%E4%B8%BA9.1%25%22%7D%7D%2C%7B%22%E8%BF%9B%E5%8F%A3%E7%A8%8E%E8%AE%A1%E7%AE%97%22%3A%7B%22%E8%BF%9B%E5%8F%A3%E7%A8%8E+%3D+%E5%95%86%E5%93%81%E5%AE%8C%E7%A8%8E%E4%BB%B7%E6%A0%BC%28%E5%8C%85%E6%8B%AC%E8%BF%90%E8%B4%B9%29+*+%E7%A8%8E%E7%8E%87%22%3A%22%28%E5%AE%8C%E7%A8%8E%E4%BB%B7%E6%A0%BC%E7%94%B1%E6%B5%B7%E5%85%B3%E6%9C%80%E7%BB%88%E8%AE%A4%E5%AE%9A%29%22%7D%7D%5D%7D"
+                                },
+                                "type": "openFloatDialog"
+                            },
+                            {
+                                "fields": {
+                                    "page": "Page_Detail",
+                                    "eventId": "2101",
+                                    "arg1": "Page_Detail_Button-TaxRate",
+                                    "args": {
+                                        "spm": "a2141.7631564.taxRate"
+                                    }
+                                },
+                                "type": "userTrack"
+                            }
+                        ],
+                        "isRichText": "true",
+                        "richText": [
+                            {
+                                "style": {
+                                    "color": "#999999"
+                                },
+                                "text": "进口税 价格已含税 "
+                            },
+                            {
+                                "imageUrl": "https://gw.alicdn.com/tfs/TB1J38IkkL0gK0jSZFxXXXWHVXa-38-38.png?getAvatar=avatar",
+                                "style": {},
+                                "type": "image"
+                            }
+                        ],
+                        "sku2Text": {
+                            "0": "进口税 价格已含税 ",
+                            "5119905256905": "进口税 价格已含税 ",
+                            "5697521771031": "进口税 价格已含税 "
+                        },
+                        "text": "进口税 价格已含税 "
+                    }
+                ]
+            }
+        }
+    },
+    "ret": [
+        "SUCCESS::调用成功"
+    ],
+    "traceId": "213e385a17388293647858220e5467",
+    "v": "1.0"
+}

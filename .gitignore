@@ -1,0 +1,16 @@
+.venv
+.env
+.idea/
+__pycache__/
+docker/volumes/*
+.jbeval
+.DS_Store
+*.log
+celerybeat-schedule*
+storage/outputs/
+.env.*
+!.env.example
+storage/example/*.xlsx
+tests/tb_test_tactics/*.xlsx
+tests/sign_test/sign-v2.0/result
+tests/sign_test/detail/output.txt

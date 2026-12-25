@@ -1,0 +1,5 @@
+
+1. 获取cookie  -> 获取token
+2. 构造时间戳t
+3. 构造params
+4. 构造sign
